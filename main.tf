@@ -14,7 +14,7 @@ locals {
     for float_ip in var.floating_ips : float_ip.name => float_ip
   }
 
-  # Build a map of all provided floating IP RDNS objects, indexed by floating
+  # Build a map of all provided floating IP rDNS objects, indexed by floating
   # IP name (for IPv4), or floating IP name and hostnum (for IPv6). With IPv6,
   # append each provided hostnum to the provisioned IPv6 network to form the
   # final IPv6 address:
@@ -72,7 +72,7 @@ resource "hcloud_floating_ip" "floating_ips" {
 
 
 # ----------------
-# Floating IP RDNS
+# Floating IP rDNS
 # ----------------
 
 resource "hcloud_rdns" "floating_ip_rdns" {

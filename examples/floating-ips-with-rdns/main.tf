@@ -1,5 +1,5 @@
 # ================================
-# Example to manage FIPs with RDNS
+# Example to manage FIPs with rDNS
 # ================================
 
 

@@ -93,8 +93,8 @@ See [examples](https://github.com/peterpramb/terraform-hcloud-floating-ips/blob/
 | [home\_location](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/floating_ip#home_location) | Location of the floating IP. | string | yes |
 | [type](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/floating_ip#type) | Type of the floating IP. | string | yes |
 | [description](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/floating_ip#description) | Description of the floating IP. | string | no |
-| [dns\_ptr](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/rdns#dns_ptr) | The DNS name the IPv4 address should resolve to. | string | no |
-| dns\_ptr6 | The DNS name(s) the IPv6 address(es) should resolve to. | list(tuple([*dns\_ptr6*](#dns_ptr6)) | no |
+| [dns\_ptr](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/rdns#dns_ptr) | The DNS name the floating IPv4 address should resolve to. | string | no |
+| dns\_ptr6 | The DNS name(s) the floating IPv6 address(es) should resolve to. | list(tuple([*dns\_ptr6*](#dns_ptr6)) | no |
 | [protection](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/floating_ip#delete_protection) | Protect floating IP from deletion. | bool | no |
 | server | Inputs for server assignment. | map([*server*](#server)) | no |
 | [labels](https://registry.terraform.io/providers/hetznercloud/hcloud/latest/docs/resources/floating_ip#labels) | Map of user-defined labels. | map(string) | no |
@@ -104,8 +104,8 @@ See [examples](https://github.com/peterpramb/terraform-hcloud-floating-ips/blob/
 
 | Index | Description | Type | Required |
 |:-----:|-------------|:----:|:--------:|
-| \[0] | The DNS name the IPv6 address should resolve to. | string | yes |
-| \[1] | The *host* part of the IPv6 address. | string | yes |
+| \[0] | The DNS name the floating IPv6 address should resolve to. | string | yes |
+| \[1] | The *host* part of the floating IPv6 address. | string | yes |
 
 
 #### *server*
@@ -142,9 +142,9 @@ floating_ips = [
 | floating\_ips | List of all floating IP objects. |
 | floating\_ip\_ids | Map of all floating IP objects indexed by ID. |
 | floating\_ip\_names | Map of all floating IP objects indexed by name. |
-| floating\_ip\_rdns | List of all floating IP RDNS objects. |
-| floating\_ip\_rdns\_ids | Map of all floating IP RDNS objects indexed by ID. |
-| floating\_ip\_rdns\_names | Map of all floating IP RDNS objects indexed by name. |
+| floating\_ip\_rdns | List of all floating IP rDNS objects. |
+| floating\_ip\_rdns\_ids | Map of all floating IP rDNS objects indexed by ID. |
+| floating\_ip\_rdns\_names | Map of all floating IP rDNS objects indexed by name. |
 | floating\_ip\_assignments | List of all floating IP assignment objects. |
 | floating\_ip\_assignment\_ids | Map of all floating IP assignment objects indexed by ID. |
 | floating\_ip\_assignment\_names | Map of all floating IP assignment objects indexed by name. |

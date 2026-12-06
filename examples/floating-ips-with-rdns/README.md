@@ -1,4 +1,4 @@
-# Floating IPs With RDNS Example
+# Floating IPs With rDNS Example
 
 This folder shows an example of [Terraform](https://www.terraform.io) code that uses the [terraform-hcloud-floating-ips](https://github.com/peterpramb/terraform-hcloud-floating-ips) module to manage floating IPs with reverse DNS in the [Hetzner Cloud](https://www.hetzner.com/cloud).
 
